@@ -1,0 +1,24 @@
+## Kausha Trivedi
+
+I build the **memory and reliability layer for AI agents** — the part that decides what
+an agent remembers, whether it stays correct over time, and how it fails safely.
+
+🧠 Founder of **Hebbrix**, building memory infrastructure for AI agents.
+
+### Selected work
+
+- **[agent-memory-bench](https://github.com/Kausha3/agent-memory-bench)** — an open
+  benchmark for the failure modes of agent memory (retraction, collision, recall,
+  conflict, preference). Offline, zero-dependency, reproducible in one command.
+- **[ccc-typed-constraint-memory](https://github.com/Kausha3/ccc-typed-constraint-memory)** —
+  context-colliding constraint benchmark and typed-constraint memory research.
+- **[ariadne-semantic-deadlock](https://github.com/Kausha3/ariadne-semantic-deadlock)** —
+  probabilistic semantic deadlock detection for multi-agent systems.
+- **[mcp-evidence-recorder](https://github.com/Kausha3/mcp-evidence-recorder)** —
+  audit evidence recorder and policy sidecar for MCP.
+
+### What I care about
+
+Agents fail in production not because retrieval missed, but because the fact they
+recalled was stale, about the wrong entity, or contradicted something they already
+believed. I work on making that layer correct, inspectable, and hard to fool.
