@@ -18,6 +18,9 @@ an agent remembers, whether it stays correct over time, and how it fails safely.
 - **[agent-memory-bench](https://github.com/Kausha3/agent-memory-bench)** — an open
   benchmark for the failure modes of agent memory (retraction, collision, recall,
   conflict, preference). Offline, zero-dependency, reproducible in one command.
+- **[typed-memory](https://github.com/Kausha3/typed-memory)** — `npm i typed-memory` —
+  a tiny temporal typed-constraint memory: facts retract instead of overwriting. Zero
+  deps, ESM + CJS, fully typed.
 - **[ccc-typed-constraint-memory](https://github.com/Kausha3/ccc-typed-constraint-memory)** —
   context-colliding constraint benchmark and typed-constraint memory research.
 - **[ariadne-semantic-deadlock](https://github.com/Kausha3/ariadne-semantic-deadlock)** —
