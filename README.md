@@ -5,6 +5,10 @@ an agent remembers, whether it stays correct over time, and how it fails safely.
 
 🧠 Founder of **Hebbrix**, building memory infrastructure for AI agents.
 
+[![Memory Playground — a typed-constraint memory retracting a stale fact](https://raw.githubusercontent.com/Kausha3/memory-playground/main/docs/retraction.gif)](https://memory-playground-kausha-trivedis-projects.vercel.app)
+
+*Above: my [Memory Playground](https://memory-playground-kausha-trivedis-projects.vercel.app) — tell it a fact, change it, and watch the stale value get retracted instead of silently winning. [Try it live.](https://memory-playground-kausha-trivedis-projects.vercel.app)*
+
 ### Selected work
 
 - **[Memory Playground](https://memory-playground-kausha-trivedis-projects.vercel.app)**
