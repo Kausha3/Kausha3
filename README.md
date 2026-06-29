@@ -7,6 +7,10 @@ an agent remembers, whether it stays correct over time, and how it fails safely.
 
 ### Selected work
 
+- **[Memory Playground](https://memory-playground-kausha-trivedis-projects.vercel.app)**
+  ([code](https://github.com/Kausha3/memory-playground)) — a live, interactive demo:
+  type facts and watch a typed-constraint memory retract stale ones in real time. Runs
+  entirely in the browser.
 - **[agent-memory-bench](https://github.com/Kausha3/agent-memory-bench)** — an open
   benchmark for the failure modes of agent memory (retraction, collision, recall,
   conflict, preference). Offline, zero-dependency, reproducible in one command.
