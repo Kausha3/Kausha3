@@ -15,6 +15,10 @@ an agent remembers, whether it stays correct over time, and how it fails safely.
   ([code](https://github.com/Kausha3/memory-playground)) — a live, interactive demo:
   type facts and watch a typed-constraint memory retract stale ones in real time. Runs
   entirely in the browser.
+- **[The State of Agent Memory](https://github.com/Kausha3/state-of-agent-memory)** — a
+  reproducible study: agent memory built on similarity search scores **0% on retraction
+  and 0% on conflict** — and it's architectural, not embedding quality. Runs offline in
+  one command.
 - **[agent-memory-bench](https://github.com/Kausha3/agent-memory-bench)** — an open
   benchmark for the failure modes of agent memory (retraction, collision, recall,
   conflict, preference). Offline, zero-dependency, reproducible in one command.
