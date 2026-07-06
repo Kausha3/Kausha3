@@ -22,7 +22,7 @@ an agent remembers, whether it stays correct over time, and how it fails safely.
 - **[agent-memory-bench](https://github.com/Kausha3/agent-memory-bench)** — an open
   benchmark for the failure modes of agent memory (retraction, collision, recall,
   conflict, preference). Offline, zero-dependency, reproducible in one command.
-- **[mcp-forge](https://github.com/Kausha3/mcp-forge)** — `npx mcp-forge <openapi-spec>` —
+- **[mcp-forge](https://github.com/Kausha3/mcp-forge)** — `npx @kausha17/mcp-forge <openapi-spec>` —
   turn any REST API into an MCP server an AI agent can call. Auth passthrough and a search
   mode that scales to large APIs. Verified end-to-end against the live Swagger Petstore.
 - **[typed-memory](https://github.com/Kausha3/typed-memory)** — `npm i typed-memory` —
