@@ -21,7 +21,11 @@ an agent remembers, whether it stays correct over time, and how it fails safely.
   one command.
 - **[agent-memory-bench](https://github.com/Kausha3/agent-memory-bench)** — an open
   benchmark for the failure modes of agent memory (retraction, collision, recall,
-  conflict, preference). Offline, zero-dependency, reproducible in one command.
+  conflict). Offline, zero-dependency, reproducible in one command.
+- **[llmtape](https://github.com/Kausha3/llmtape)** — deterministic testing for LLM apps:
+  record real model calls once, replay them in CI with no network or API key, assert
+  semantically. Redacts secrets from tapes, handles streaming, verified end-to-end against
+  the real Anthropic SDK.
 - **[mcp-forge](https://github.com/Kausha3/mcp-forge)** — `npx @kausha17/mcp-forge <openapi-spec>` —
   turn any REST API into an MCP server an AI agent can call. Auth passthrough and a search
   mode that scales to large APIs. Verified end-to-end against the live Swagger Petstore.
